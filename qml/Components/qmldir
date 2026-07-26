@@ -1,0 +1,10 @@
+module Components
+Card 1.0 Card.qml
+IconButton 1.0 IconButton.qml
+PrimaryButton 1.0 PrimaryButton.qml
+TagChip 1.0 TagChip.qml
+WaveformVisualizer 1.0 WaveformVisualizer.qml
+TransportBar 1.0 TransportBar.qml
+SidebarNav 1.0 SidebarNav.qml
+MobileNavBar 1.0 MobileNavBar.qml
+HeaderBar 1.0 HeaderBar.qml

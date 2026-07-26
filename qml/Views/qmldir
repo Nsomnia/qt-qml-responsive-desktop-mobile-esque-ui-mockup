@@ -1,0 +1,6 @@
+module Views
+SunoStudioView 1.0 SunoStudioView.qml
+ProjectMVideoView 1.0 ProjectMVideoView.qml
+LlmLyricsView 1.0 LlmLyricsView.qml
+MediaLibraryView 1.0 MediaLibraryView.qml
+SettingsView 1.0 SettingsView.qml
